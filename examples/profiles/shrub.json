@@ -1,0 +1,37 @@
+{
+  "name": "Branched fruiting shrub",
+  "source": "Illustrative design. All dimensions assumed, independent of the high-detail field study.",
+  "height_cm": 82,
+  "radius_cm": 1.25,
+  "nodes": 12,
+  "bare_pct": 18,
+  "divergence_deg": 137.5,
+  "leaf_length_cm": 12,
+  "leaf_width_cm": 6,
+  "leaf_angle_deg": 27,
+  "droop_deg": 45,
+  "leaf": "ovate",
+  "arrangement": "opposite",
+  "tip": "berry",
+  "head_cm": 5,
+  "wind_m_s": 3,
+  "stiffness": 1.2,
+  "variation_pct": 11,
+  "branches": [
+    {
+      "count": 6,
+      "length_pct": 56,
+      "angle_deg": 60,
+      "nodes": 5
+    },
+    {
+      "count": 3,
+      "length_pct": 55,
+      "angle_deg": 44,
+      "nodes": 4
+    }
+  ],
+  "locked": [
+    "height_cm"
+  ]
+}

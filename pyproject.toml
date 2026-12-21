@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sorghum-plantbuilder"
+version = "0.1.0"
+description = "Build, inspect and fit procedural plant meshes for Blender"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+fit = ["Pillow>=10,<14"]
+
+[project.scripts]
+plantbuilder = "plantbuilder.__main__:main"
+
+[tool.setuptools]
+packages = ["plantbuilder"]
+
+[tool.ruff]
+line-length = 100

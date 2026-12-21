@@ -1,0 +1,10 @@
+{
+  "heads": 132,
+  "meshes": 2685,
+  "keys": 25082,
+  "anchors": 29535,
+  "max_motion_component_error_m": 2.384185791015625e-07,
+  "max_centerline_length_error_m": 2.384185791015625e-07,
+  "max_displacement_m": 0.14182089269161224,
+  "max_relative_node_and_blade_base_change_m": 0.0020639607682824135
+}

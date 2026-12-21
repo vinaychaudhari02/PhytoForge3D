@@ -1,0 +1,34 @@
+plot,genotype,PI,source_page,review,observation
+G01,RTx430,PI655996,20,Inspect,"The model has a broader, blunt crown. The photographed heads narrow toward their tips and the leaves hang closer to the stalk."
+G02,BTx642,PI656029,24,Inspect,The photographed heads are narrow fans. The model has a wider upper mass and less exposed stalk below it.
+G03,BTx623,PI564163,11,Similar,Both show a long upright head. The model has a squared tip and more regular leaf spacing.
+G04,Wray,PI653616,,Missing,No reference page for Wray. The branch and leaf shapes remain unverified.
+G05,Matche-Dakomia,PI513676,8,Inspect,The photographed head is fuller above the middle. The model flares at the base and ends abruptly at the apex.
+G06,IS 6705,PI660557,30,Priority,The modeled head projects sideways. The photographed terminal cluster hangs more steeply. The tied stalks limit neck-angle inference.
+G07,SC 265,PI533766,9,Inspect,The model captures a leaning head. The photo shows several stalks at much wider angles. Compare the whole clump before changing stem lean.
+G08,CSM-63,PI655981,18,Inspect,"The model has orderly gaps between lateral branches. The photographed heads look finer and less regular, with varying degrees of droop."
+G09,SC 971,PI656111,29,Similar,"Both show upright, elongated heads with lower branches separated. The model has more uniform leaf arches."
+G10,IS 7173,PI660563,31,Priority,The photo shows long hanging strands under curved axes. The model branches stay closer to the axis. Check lateral length and droop separately.
+G11,Segaolane,PI656023,22,Inspect,The model has an open base but a broad flat top. The photo shows heads narrowing toward the tip and long exposed necks.
+G12,IS 12646,PI276816,4,Similar,Both show open branching and an exposed stalk. The illustration has a more regular sequence of side branches.
+G13,Grassl,PI154844,1,Priority,The short photographed heads look compact and rounded. The model has a broad uneven crown with gaps through the centre.
+G14,IS 12661,PI276837,5,Similar,Both show narrow heads with some separated lower branches. The photograph shows much more irregular leaf descent.
+G15,Macia,PI565121,12,Inspect,The model is wider at its flat crown than the more rounded photographed heads. Lower leaves in the photo bend at several points.
+G16,SC 1103,PI576434,15,Priority,Photographed heads are compact and oval. The model has a flared upper edge and more visible spaces between lower branches.
+G17,Ajabsido,PI656015,21,Inspect,The photographed heads are fuller through the middle. The model has a stepped outline and separated tiers.
+G18,Mota Maradi,PI656050,27,Similar,Both show a narrow column. The photo has more varied head angles across stems and longer hanging leaf tips.
+G19,P898012,PI656057,28,Similar,Open side branches and gaps appear in both views. The lower model branches form a more regular ladder.
+G20,SC 1345,PI597980,17,Similar,The upright photographed heads and the model share a compact column. One stalk in the photo leans much farther out.
+G21,SRN39,PI656027,23,Inspect,"The photo has a compact, rounded central head on an exposed neck. The model is wider at the top, with spaced lower branches."
+G22,Kamjin,PI660565,32,Priority,The photographed heads form wide hanging fans. The model has a narrower pointed outline with shorter hanging tips.
+G23,SC 35,PI534133,10,Similar,Both show tall compact heads and some separation at the base. The modeled blades arc more evenly than the photographed leaves.
+G24,IRAT204,PI656031,25,Inspect,The separated lower branches are visible in both views. The model has a wider tip and a more symmetric outline.
+G25,Juar,PI180348,3,Similar,Short heads and a bent stalk occur in both views. The scale of the photo prevents assessment of individual awns.
+G26,IS 11257,PI329501,7,Priority,The photographed heads appear short and full. The modeled head is elongated and open. Keep both forms as hypotheses given the conflicting accession descriptor.
+G27,Djofela,PI585966,16,Inspect,The model shows drooping sides but a straighter upper stalk. The photographed stalks arch strongly and appear dry. Maturity may explain part of the difference.
+G28,MN 2014,PI156178,2,Priority,The photograph shows groups of hanging branchlets with irregular gaps. The model has evenly stacked branches and a narrower silhouette.
+G29,Luwaiah,PI569459,13,Similar,"Both show a long, slender head. The overlapping stalks in the photograph obscure the branch pattern. Leaf condition differs strongly."
+G30,IS 22849,PI570071,14,Priority,"The lateral branches hang in both views. The model repeats nearly symmetric tiers while the photo shows uneven, clustered strands."
+G31,Combine Kafir 60,PI655988,19,Inspect,The photographed heads look slimmer and more rounded at the tip. The model has a wider crown and more exposed lower branches.
+G32,Kuyuma,PI656044,26,Priority,"The photo shows full, broad pyramidal heads. The model has long sparse basal branches and most of the grain mass near the top."
+G33,IS 11059,PI329301,6,Limited,Leaves obscure most heads. A visible hanging cluster looks rounder and fuller than the horizontal model. A clear side view is needed before reshaping it.

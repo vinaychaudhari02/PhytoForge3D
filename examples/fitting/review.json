@@ -1,0 +1,6 @@
+{
+  "reference": "Repository portrait docs/images/sorghum.png, seed 42. Demonstration only.",
+  "observation": "Several central blades appear nearly vertical from this camera angle.",
+  "limitation": "This is a design alternative based on the synthetic portrait. It supplies no biological measurements.",
+  "changes": {"divergence_deg": 174, "droop_deg": 105}
+}

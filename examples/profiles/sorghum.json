@@ -1,0 +1,24 @@
+{
+  "name": "Sorghum study",
+  "source": "Illustrative design. All dimensions assumed, independent of the high-detail field study.",
+  "height_cm": 155,
+  "radius_cm": 1.25,
+  "nodes": 12,
+  "bare_pct": 18,
+  "divergence_deg": 167,
+  "leaf_length_cm": 65,
+  "leaf_width_cm": 8.6,
+  "leaf_angle_deg": 52,
+  "droop_deg": 115,
+  "leaf": "blade",
+  "arrangement": "alternate",
+  "tip": "panicle",
+  "head_cm": 26,
+  "wind_m_s": 3,
+  "stiffness": 1.2,
+  "variation_pct": 19,
+  "branches": [],
+  "locked": [
+    "height_cm"
+  ]
+}

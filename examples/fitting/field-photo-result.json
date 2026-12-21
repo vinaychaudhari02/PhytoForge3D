@@ -1,0 +1,151 @@
+{
+  "start": 0.10512687726566546,
+  "orientation_search": [
+    [
+      0.10512687726566546,
+      0
+    ],
+    [
+      0.14397905759162305,
+      45
+    ],
+    [
+      0.1561001598295152,
+      90
+    ],
+    [
+      0.10696266397578204,
+      135
+    ]
+  ],
+  "azimuth": 90,
+  "elevation": 0,
+  "actions": [
+    {
+      "field": "leaf_length_cm",
+      "before": 65,
+      "after": 78.0,
+      "score": 0.16471188169301376
+    },
+    {
+      "field": "leaf_width_cm",
+      "before": 8.6,
+      "after": 10.32,
+      "score": 0.17438423645320197
+    },
+    {
+      "field": "leaf_width_cm",
+      "before": 10.32,
+      "after": 11.18,
+      "score": 0.1829683698296837
+    }
+  ],
+  "proposed_iou": 0.1829683698296837,
+  "original": {
+    "name": "Sorghum study",
+    "source": "Illustrative design. All dimensions assumed, independent of the high-detail field study.",
+    "height_cm": 155,
+    "radius_cm": 1.25,
+    "nodes": 12,
+    "bare_pct": 18,
+    "divergence_deg": 167,
+    "leaf_length_cm": 65,
+    "leaf_width_cm": 8.6,
+    "leaf_angle_deg": 52,
+    "droop_deg": 115,
+    "leaf": "blade",
+    "arrangement": "alternate",
+    "tip": "panicle",
+    "head_cm": 26,
+    "wind_m_s": 3,
+    "stiffness": 1.2,
+    "variation_pct": 19,
+    "branches": [],
+    "locked": [
+      "height_cm"
+    ]
+  },
+  "geometry": {
+    "status": "passed",
+    "seed": 42,
+    "requested": {
+      "name": "Sorghum study",
+      "source": "Illustrative design. All dimensions assumed, independent of the high-detail field study.",
+      "height_cm": 155,
+      "radius_cm": 1.25,
+      "nodes": 12,
+      "bare_pct": 18,
+      "divergence_deg": 167,
+      "leaf_length_cm": 78.0,
+      "leaf_width_cm": 11.18,
+      "leaf_angle_deg": 52,
+      "droop_deg": 115,
+      "leaf": "blade",
+      "arrangement": "alternate",
+      "tip": "panicle",
+      "head_cm": 26,
+      "wind_m_s": 3,
+      "stiffness": 1.2,
+      "variation_pct": 19,
+      "branches": [],
+      "locked": [
+        "height_cm"
+      ]
+    },
+    "resolved": {
+      "name": "Sorghum study",
+      "source": "Illustrative design. All dimensions assumed, independent of the high-detail field study.",
+      "height_cm": 155,
+      "radius_cm": 1.25,
+      "nodes": 12,
+      "bare_pct": 18,
+      "divergence_deg": 167,
+      "leaf_length_cm": 78.0,
+      "leaf_width_cm": 11.18,
+      "leaf_angle_deg": 52,
+      "droop_deg": 115,
+      "leaf": "blade",
+      "arrangement": "alternate",
+      "tip": "panicle",
+      "head_cm": 26,
+      "wind_m_s": 3,
+      "stiffness": 1.2,
+      "variation_pct": 19,
+      "branches": [],
+      "locked": [
+        "height_cm"
+      ]
+    },
+    "actions": [],
+    "poses": {
+      "rest": {
+        "vertices": 19382,
+        "faces": 16708,
+        "lowest_mm": 0.0,
+        "top_cm": 181.9532
+      },
+      "positive": {
+        "vertices": 19382,
+        "faces": 16708,
+        "lowest_mm": 0.0,
+        "top_cm": 181.8465
+      },
+      "negative": {
+        "vertices": 19382,
+        "faces": 16708,
+        "lowest_mm": 0.0,
+        "top_cm": 181.4984
+      }
+    },
+    "ground_violation_mm": 0
+  },
+  "mode": "chroma",
+  "roi": [
+    0.0,
+    0.0,
+    1.0,
+    0.84
+  ],
+  "reference_sha256": "4b3de26bc45bca95572377e6d3f79c50f5bd1fc564002165e32a7519243ce8c9",
+  "status": "review"
+}

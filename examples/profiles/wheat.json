@@ -1,0 +1,24 @@
+{
+  "name": "Wheat-like culm",
+  "source": "Illustrative design. All dimensions assumed, independent of the high-detail field study.",
+  "height_cm": 78,
+  "radius_cm": 0.27,
+  "nodes": 6,
+  "bare_pct": 18,
+  "divergence_deg": 178,
+  "leaf_length_cm": 24,
+  "leaf_width_cm": 2.25,
+  "leaf_angle_deg": 64,
+  "droop_deg": 68,
+  "leaf": "blade",
+  "arrangement": "alternate",
+  "tip": "spike",
+  "head_cm": 11,
+  "wind_m_s": 3,
+  "stiffness": 1.2,
+  "variation_pct": 11,
+  "branches": [],
+  "locked": [
+    "height_cm"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Needle-leaved sapling",
+  "source": "Illustrative design. All dimensions assumed, independent of the high-detail field study.",
+  "height_cm": 165,
+  "radius_cm": 2,
+  "nodes": 12,
+  "bare_pct": 18,
+  "divergence_deg": 137.5,
+  "leaf_length_cm": 12,
+  "leaf_width_cm": 0.6,
+  "leaf_angle_deg": 32,
+  "droop_deg": 22,
+  "leaf": "needle",
+  "arrangement": "whorled",
+  "tip": "none",
+  "head_cm": 1,
+  "wind_m_s": 3,
+  "stiffness": 1.2,
+  "variation_pct": 11,
+  "branches": [
+    {
+      "count": 11,
+      "length_pct": 39,
+      "angle_deg": 90,
+      "nodes": 8
+    },
+    {
+      "count": 4,
+      "length_pct": 41,
+      "angle_deg": 64,
+      "nodes": 5
+    }
+  ],
+  "locked": [
+    "height_cm"
+  ]
+}

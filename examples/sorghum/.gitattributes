@@ -1,0 +1,4 @@
+*.blend binary
+*.csv -text
+*.jpg binary
+*.png binary

@@ -1,0 +1,31 @@
+{
+  "name": "Trifoliate herb study",
+  "source": "Illustrative design. All dimensions assumed, independent of the high-detail field study.",
+  "height_cm": 22,
+  "radius_cm": 0.32,
+  "nodes": 12,
+  "bare_pct": 18,
+  "divergence_deg": 137.5,
+  "leaf_length_cm": 9,
+  "leaf_width_cm": 4.5,
+  "leaf_angle_deg": 22,
+  "droop_deg": 30,
+  "leaf": "trifoliate",
+  "arrangement": "alternate",
+  "tip": "none",
+  "head_cm": 1,
+  "wind_m_s": 3,
+  "stiffness": 1.2,
+  "variation_pct": 11,
+  "branches": [
+    {
+      "count": 5,
+      "length_pct": 65,
+      "angle_deg": 56,
+      "nodes": 4
+    }
+  ],
+  "locked": [
+    "height_cm"
+  ]
+}

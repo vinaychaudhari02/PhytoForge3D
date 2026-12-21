@@ -1,0 +1,24 @@
+{
+  "name": "Sunflower study",
+  "source": "Illustrative design. All dimensions assumed, independent of the high-detail field study.",
+  "height_cm": 130,
+  "radius_cm": 1.25,
+  "nodes": 12,
+  "bare_pct": 18,
+  "divergence_deg": 137.5,
+  "leaf_length_cm": 32,
+  "leaf_width_cm": 23,
+  "leaf_angle_deg": 30,
+  "droop_deg": 49,
+  "leaf": "ovate",
+  "arrangement": "alternate",
+  "tip": "daisy",
+  "head_cm": 30,
+  "wind_m_s": 3,
+  "stiffness": 1.2,
+  "variation_pct": 11,
+  "branches": [],
+  "locked": [
+    "height_cm"
+  ]
+}
